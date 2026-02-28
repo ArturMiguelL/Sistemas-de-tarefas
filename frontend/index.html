@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Tarefas</title>
+</head>
+<body>
+    <main class="container">
+        <h1 id="titulotela">Sistemas de tarefas</h1>
+       <section class="form-section">
+        <form id="tarefaForm">
+           <div id="input-conteiner">
+
+    <input type="hidden" id="id" class="form-control">
+
+    <div class="input-group">
+        <label class="form-label">Titulo da tarefa</label>
+        <input type="text" id="titulo" placeholder="Titulo" class="form-control" required>
+    </div>
+
+    <div class="input-group">
+        <label class="form-label">Descrição da tarefa</label>
+        <input type="text" id="descricao" placeholder="Descrição" class="form-control" required>
+    </div>
+
+    <div class="input-group">
+        <label class="form-label">Status da tarefa</label>
+        <select name="sta" id="sta" class="form-control" required>
+            <option value="andamento">Em andamento</option>
+            <option value="pendente">Pendente</option>
+            <option value="concluida">Concluída</option>
+        </select>
+    </div>
+
+    <div class="input-group">
+        <label class="form-label">Prioridade da tarefa</label>
+        <select name="prioridade" id="prioridade" class="form-control" required>
+            <option value="baixa">Baixa</option>
+            <option value="media">Média</option>
+            <option value="alta">Alta</option>
+        </select>
+    </div>
+
+    <input type="hidden" id="dataCriacao" class="form-control">
+
+    <button type="submit" class="btn-salvar">Salvar</button>
+
+</div>
+       </section>
+      <section class="list-section">
+    <div class="header-lista">
+        <h2>Lista de tarefas</h2>
+
+        <div id="EscolherPrioridade">
+            <label class="form-label">Procure pelo status:</label>
+            <select name="prioridade" id="prioridadeFiltro" class="form-control">
+                <option value="">Todas</option>
+                <option value="andamento">Em andamento</option>
+                <option value="pendente">Pendente</option>
+                <option value="concluida">Concluída</option>
+            </select>
+        </div>
+    </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Titulo</th>
+                    <th>Descrição</th>
+                    <th>Status</th>
+                    <th>Prioridade</th>
+                    <th>Data de Criação</th>
+                    <th>Funções</th>
+                </tr>
+            </thead>
+            <tbody id="tabelaTarefa">
+                </tbody>
+        </table>
+       </section>
+    </main>
+    <script src="script.js"></script>
+    
+</body>
+</html>
